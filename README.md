@@ -29,3 +29,14 @@
 - `machine-readable/variable_schema.json`
 
 Русская и английская версии включены. См. также `README.en.md`.
+---
+
+## Цитирование и лицензия
+
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.25421477)
+
+Материалы проекта распространяются на условиях открытой лицензии [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org).
+
+**Ссылка для цитирования:**
+> Shvets, A. (2026). *Everyday Digital Traces for Longitudinal Research on Health and Behavior* (v0.01). Zenodo. https://doi.org/10.5281/zenodo.25421477
+
