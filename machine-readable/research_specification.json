@@ -1,0 +1,46 @@
+{
+  "project_id": "digital-traces-longitudinal-health-behavior",
+  "version": "1.0.0",
+  "status": "conceptual_proposal",
+  "empirical_validation": false,
+  "hypothesis_id": "H001",
+  "research_question": "Can longitudinal heterogeneous digital traces help identify persistent dietary behavior changes following illness and treatment?",
+  "candidate_events": [
+    "illness",
+    "healthcare_encounter",
+    "prescription",
+    "pharmacy_dispensing"
+  ],
+  "candidate_behavioral_signals": [
+    "food_purchase",
+    "meal_order",
+    "dietary_self_report",
+    "food_diary"
+  ],
+  "microbiome": {
+    "direct_measurement_required_for_microbiome_claims": true,
+    "infer_from_digital_traces": false
+  },
+  "interpretation_constraints": [
+    "purchase_is_not_consumption",
+    "prescription_is_not_adherence",
+    "temporal_association_is_not_causation"
+  ],
+  "ethics": {
+    "lawful_access_required": true,
+    "consent_where_required": true,
+    "data_minimization_required": true,
+    "personal_data_in_repository": false
+  },
+  "validation": {
+    "independent_validation_recommended": true,
+    "report_null_results": true,
+    "assess_alternatives": true
+  },
+  "ai_guidance": {
+    "track_provenance": true,
+    "separate_exploratory_and_confirmatory": true,
+    "do_not_claim_unsupported_causality": true,
+    "do_not_bypass_access_controls": true
+  }
+}

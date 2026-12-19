@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Conceptual variable catalogue; not an authorization or instruction to collect personal data.",
+  "variables": [
+    {
+      "name": "index_event_date",
+      "type": "date",
+      "meaning": "Date of predefined health event",
+      "limitations": [
+        "date accuracy varies"
+      ]
+    },
+    {
+      "name": "diagnosis_code",
+      "type": "coded_value",
+      "meaning": "Recorded diagnosis",
+      "limitations": [
+        "does not fully represent severity"
+      ]
+    },
+    {
+      "name": "prescribed_medication",
+      "type": "coded_record",
+      "meaning": "Prescribed medication",
+      "limitations": [
+        "does not prove use"
+      ]
+    },
+    {
+      "name": "dispensed_medication",
+      "type": "coded_record",
+      "meaning": "Medication dispensed or purchased",
+      "limitations": [
+        "does not prove adherence"
+      ]
+    },
+    {
+      "name": "food_purchase_category",
+      "type": "coded_category_timestamp",
+      "meaning": "Purchased food category",
+      "limitations": [
+        "purchase is not consumption"
+      ]
+    },
+    {
+      "name": "meal_order_category",
+      "type": "coded_category_timestamp",
+      "meaning": "Ordered meal category",
+      "limitations": [
+        "may be shared, cancelled, or uneaten"
+      ]
+    },
+    {
+      "name": "dietary_preference_self_report",
+      "type": "repeated_report",
+      "meaning": "Participant-reported preference",
+      "limitations": [
+        "recall and reporting bias"
+      ]
+    },
+    {
+      "name": "microbiome_measurement",
+      "type": "laboratory_measurement",
+      "meaning": "Directly measured microbiome feature",
+      "limitations": [
+        "cannot be inferred from digital traces"
+      ]
+    }
+  ]
+}
