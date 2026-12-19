@@ -16,3 +16,13 @@ A purchase is not consumption; a prescription does not prove medication use; dig
 - Automated systems: `machine-readable/`
 
 Russian and English materials are included. See `README.md` for the Russian overview.
+---
+
+## Citation & License
+
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.25421477)
+
+This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org).
+
+**How to cite:**
+> Shvets, A. (2026). *Everyday Digital Traces for Longitudinal Research on Health and Behavior* (v0.01). Zenodo. https://doi.org/10.5281/zenodo.25421477
