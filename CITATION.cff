@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this research framework or documentation, please cite it as below."
+title: "Everyday Digital Traces for Longitudinal Research on Health and Behavior"
+authors:
+  - family-names: "Shvets"
+    given-names: "Andrey"
+    orcid: "https://orcid.org"
+version: 0.01
+date-released: 2026-12-19
+license: CC-BY-4.0
+doi: 10.5281/zenodo.25421477
+url: "https://github.com"
